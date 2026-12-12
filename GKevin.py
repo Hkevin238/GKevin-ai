@@ -49,7 +49,7 @@ chat_gpt_css = f"""
     background-repeat: repeat !important;
     background-size: 500px 500px !important;
     animation: moveSparkles 90s linear infinite !important;
-    color: #ffffff !important;
+    color: #fffff2 !important;
 }}
 
 /* Guhisha Header na Footer ya Streamlit */
