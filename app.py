@@ -81,7 +81,7 @@ async def chat(request: ChatRequest):
     def generate():
         try:
             stream = client.chat.completions.create(
-                model=model,
+                model="openai/gpt-oss-20b",
                 messages=messages,
                 temperature=0.7,
                 max_tokens=1024,
